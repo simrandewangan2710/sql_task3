@@ -1,0 +1,51 @@
+"project_id","project_name","start_date","end_date","status","budget","client_id","dept_id"
+1,"E-Commerce Platform Redesign","2024-01-15","2024-06-30","Completed","150000.00",1,2
+2,"Internal CRM Development Phase 1","2024-02-01","2024-11-01","Ongoing","250000.50",3,1
+3,"Global Server Infrastructure Upgrade","2023-10-20","2024-03-15","Completed","550000.00",5,4
+4,"Marketing Campaign Analysis Tool","2024-05-10",NULL,"Planned","95000.75",2,3
+5,"HR Payroll System Integration","2024-01-05","2024-04-30","Completed","120000.00",4,1
+6,"Mobile App Feature Expansion","2024-03-22","2024-12-15","Ongoing","310000.25",1,2
+7,"AI-Powered Customer Service Bot","2024-07-01",NULL,"Planned","450000.00",3,5
+8,"Legacy Data Migration Project","2023-11-01","2024-02-28","Completed","85000.00",2,4
+9,"Q3 Financial Reporting System","2024-06-15","2024-08-30","Ongoing","180000.00",5,3
+10,"Supply Chain Optimization Pilot","2024-01-20","2024-05-20","Completed","210000.99",4,2
+11,"Augmented Reality Product Viewer","2024-04-01","2025-01-31","Ongoing","390000.00",1,5
+12,"Website SEO Audit and Implementation","2024-02-14","2024-05-14","Completed","65000.00",3,3
+13,"Network Security Enhancement","2024-09-01",NULL,"Planned","150000.00",2,4
+14,"Vendor Management Portal","2023-12-01","2024-06-01","Completed","280000.50",5,1
+15,"Internal Knowledge Base Revamp","2024-05-05","2024-11-05","Ongoing","90000.00",4,2
+16,"Blockchain Proof-of-Concept","2024-08-01",NULL,"Planned","600000.00",1,5
+17,"Disaster Recovery Plan Testing","2024-01-01","2024-03-31","Completed","75000.00",3,4
+18,"Client Feedback Collection System","2024-04-10","2024-10-10","Ongoing","110000.00",2,3
+19,"Warehouse Automation Study","2024-03-01","2024-06-30","Completed","190000.00",5,2
+20,"New Employee Onboarding Module","2024-07-15",NULL,"Planned","80000.00",4,1
+21,"API Documentation and Standardization","2024-01-10","2024-04-10","Completed","55000.00",1,5
+22,"Regional Expansion Strategy Report","2024-06-01","2024-12-31","Ongoing","220000.00",3,3
+23,"Office Space Technology Integration","2024-03-05","2024-05-05","Completed","130000.00",2,4
+24,"Interactive Training Modules","2024-08-20",NULL,"Planned","105000.00",5,1
+25,"Search Algorithm Improvement","2024-02-29","2024-05-30","Completed","170000.50",4,2
+26,"Cloud Infrastructure Migration","2024-05-01","2025-03-31","Ongoing","480000.00",1,4
+27,"Data Governance Policy Implementation","2024-09-15",NULL,"Planned","125000.00",3,3
+28,"Security Penetration Testing","2024-01-25","2024-02-25","Completed","50000.00",2,5
+29,"Product Recommendation Engine","2024-04-15","2024-10-15","Ongoing","330000.00",5,2
+30,"Internal Communication Platform","2024-03-01","2024-06-01","Completed","140000.00",4,1
+31,"Renewable Energy Assessment","2024-07-05","2025-01-05","Ongoing","195000.00",1,3
+32,"International Compliance Audit","2024-02-01","2024-04-01","Completed","95000.00",3,4
+33,"Next-Gen UI/UX Prototype","2024-10-01",NULL,"Planned","270000.00",2,2
+34,"Automated Bug Tracking System","2024-03-15","2024-07-15","Completed","70000.00",5,5
+35,"Customer Retention Initiative","2024-05-25","2024-11-25","Ongoing","160000.00",4,3
+36,"Digital Asset Management System","2024-01-12","2024-06-12","Completed","200000.00",1,1
+37,"Smart Sensor Integration","2024-08-05","2025-02-05","Ongoing","520000.00",3,4
+38,"Employee Wellness Program Launch","2024-06-10","2024-09-10","Completed","55000.00",2,1
+39,"Financial Forecasting Model v2","2024-11-01",NULL,"Planned","300000.00",5,3
+40,"Chatbot Natural Language Processing","2024-04-20","2024-09-20","Completed","230000.00",4,5
+41,"Supply Chain Risk Assessment","2024-07-20","2025-04-20","Ongoing","135000.00",1,2
+42,"Sales Performance Dashboard","2024-02-10","2024-05-10","Completed","88000.00",3,3
+43,"IT Asset Inventory System","2024-10-15",NULL,"Planned","60000.00",2,4
+44,"Corporate Training Program Update","2024-01-08","2024-03-08","Completed","52000.00",5,1
+45,"Data Warehouse Optimization","2024-05-15","2025-01-15","Ongoing","410000.00",4,5
+46,"Product Feature Sunset Audit","2024-06-25","2024-09-25","Completed","78000.00",1,2
+47,"VR Training Simulation Development","2024-09-05",NULL,"Planned","750000.00",3,5
+48,"Cross-Departmental Collaboration Tool","2024-03-05","2024-08-05","Ongoing","145000.00",2,1
+49,"Financial System Upgrade","2024-01-01","2024-07-31","Completed","350000.00",5,4
+50,"Annual Security Audit","2024-12-01",NULL,"Planned","98000.00",4,3

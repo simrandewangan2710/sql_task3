@@ -1,0 +1,51 @@
+"dept_id","dept_name","location","employee_limit"
+1,"Web Development","Nagpur",20
+2,"Mobile App Development","Pune",15
+3,"Software Testing","Nagpur",12
+4,"UI/UX Design","Mumbai",10
+5,"Cloud Services","Hyderabad",18
+6,"Digital Marketing","Nagpur",25
+7,"Data Analytics","Bangalore",14
+8,"AI & ML Research","Hyderabad",10
+9,"Network Security","Pune",12
+10,"Technical Support","Nagpur",30
+11,"HR & Recruitment","Nagpur",8
+12,"Finance & Accounts","Mumbai",10
+13,"Sales","Delhi",22
+14,"Business Development","Nagpur",18
+15,"Client Relations","Bangalore",15
+16,"Graphic Design","Nagpur",10
+17,"Content Writing","Pune",12
+18,"SEO Optimization","Nagpur",10
+19,"Social Media Marketing","Mumbai",15
+20,"DevOps","Hyderabad",16
+21,"IT Infrastructure","Bangalore",14
+22,"R&D Department","Pune",8
+23,"Quality Assurance","Nagpur",10
+24,"Training & Development","Nagpur",12
+25,"Customer Success","Mumbai",18
+26,"Operations","Hyderabad",20
+27,"Legal & Compliance","Delhi",6
+28,"Cybersecurity","Bangalore",10
+29,"System Administration","Nagpur",14
+30,"Product Management","Pune",10
+31,"ERP Solutions","Mumbai",8
+32,"CRM Solutions","Nagpur",10
+33,"Data Engineering","Hyderabad",12
+34,"Backend Development","Bangalore",15
+35,"Frontend Development","Nagpur",12
+36,"Blockchain Development","Pune",10
+37,"Embedded Systems","Hyderabad",8
+38,"AR/VR Development","Mumbai",6
+39,"IoT Solutions","Bangalore",10
+40,"Game Development","Nagpur",14
+41,"Customer Support","Pune",20
+42,"Project Management","Nagpur",10
+43,"Server Maintenance","Hyderabad",8
+44,"Automation","Bangalore",12
+45,"UI Prototyping","Mumbai",6
+46,"Database Administration","Pune",10
+47,"Technical Documentation","Nagpur",8
+48,"Email Marketing","Mumbai",12
+49,"Helpdesk","Nagpur",15
+50,"Innovation Lab","Hyderabad",6
